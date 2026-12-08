@@ -1,4 +1,4 @@
-# [Project Name, e.g., Inventory Management System]
+# E-Commerce Website
 
 ## 📖 Case Study
 **The Goal:** Develop a full-stack web application during my internship at Infynow Software Solutions to fulfill a training requirement and simulate a real-world development workflow.
